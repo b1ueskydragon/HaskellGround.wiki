@@ -22,3 +22,5 @@ https://wiki.haskell.org/Tail_recursion
 > In Haskell, the function call model is a little different, 
 > function calls might not use a new stack frame, 
 > so making a function tail-recursive typically isn't as big a deal
+
+https://ja.wikipedia.org/wiki/%E6%9C%AB%E5%B0%BE%E5%86%8D%E5%B8%B0#%E6%9C%AB%E5%B0%BE%E5%91%BC%E5%87%BA%E3%81%97%E6%9C%80%E9%81%A9%E5%8C%96
